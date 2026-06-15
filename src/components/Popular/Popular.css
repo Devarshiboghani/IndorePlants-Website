@@ -1,0 +1,100 @@
+.popular-section {
+  background: linear-gradient(135deg, #042918 0%, #0c3b22 50%, #03160a 100%);
+  min-height: 100vh;
+  padding-bottom: 80px;
+}
+
+.popular-title {
+  font-family: "Yellowtail", cursive, sans-serif;
+  font-size: 52px;
+  color: #ffc107;
+  animation: slideInDown 1s ease-in-out;
+}
+
+.left {
+  animation: slideInDown 1s ease-in-out;
+}
+
+.popular-section .text-secondary {
+  color: #a0a0a0 !important;
+  font-size: 18px;
+}
+
+.plant-card {
+  background-color: #052212;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  margin-top: 100px;
+  position: relative;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.plant-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+.plant-image-wrapper {
+  position: absolute;
+  top: -90px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.plant-img {
+  width: 220px !important;
+  height: auto;
+}
+
+.plant-image-wrapper .img {
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.plant-card:hover .plant-image-wrapper img {
+  transform: scale(1.05);
+}
+
+.plant-info {
+  margin-top: 100px;
+}
+
+.botanical-name {
+  color: #a0a0a0;
+  font-size: 14px;
+}
+
+.plant-name {
+  font-size: 24px;
+}
+
+.rating {
+  font-size: 16px;
+  letter-spacing: 2px;
+}
+
+.cart-btn {
+  background-color: #ffc107;
+  border: none;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition:
+    background-color 0.3s ease,
+    transform 0.2s ease;
+}
+
+.cart-btn:hover {
+  background-color: #e0a800;
+  transform: scale(1.05);
+}
+
+.price {
+  font-size: 20px;
+}
