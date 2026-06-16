@@ -79,9 +79,10 @@ const Header = () => {
               data-aos-duration="1500"
             >
               <h1 className="display-4 fw-bold lh-sm mb-3">
-                <span className="text-warning">Plants</span> make a <br />
-                positive <span className="text-warning">impact</span> on <br />{" "}
-                your enviroment
+                <span className="text-warning">Plants</span> make a{" "}
+                <br className="tablet-break" />
+                positive <span className="text-warning">impact</span> on{" "}
+                <br className="tablet-break-1" /> your enviroment
               </h1>
               <p className="text-secondary mb-4 fs-5">
                 Lorem ipsum, dolor sit amet consectetur adipisicing elit.

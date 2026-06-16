@@ -29,11 +29,11 @@ const Footer = () => {
 
           {/* Footer Content */}
           <div className="row text-center text-md-start">
-            <div className="col-md-3 mb-4">
+            <div className="col-12 col-sm-6 col-lg-3 mb-4">
               <h3 className="fw-bold">IndorePlants.</h3>
             </div>
 
-            <div className="col-md-3 mb-4">
+            <div className="col-12 col-sm-6 col-lg-3 mb-4">
               <h5>Quick Link</h5>
               <ul className="list-unstyled">
                 <li>
@@ -54,7 +54,7 @@ const Footer = () => {
               </ul>
             </div>
 
-            <div className="col-md-3 mb-4">
+            <div className="col-12 col-sm-6 col-lg-3 mb-4">
               <h5>Popular Services</h5>
               <ul className="list-unstyled">
                 <li>
@@ -72,7 +72,7 @@ const Footer = () => {
               </ul>
             </div>
 
-            <div className="col-md-3 mb-4">
+            <div className="col-12 col-sm-6 col-lg-3 mb-4">
               <h5>Contact Us</h5>
               <p>+88 333 78 901</p>
               <p>lightcodecamp@gmail.com</p>
@@ -81,11 +81,11 @@ const Footer = () => {
           </div>
 
           <div
-            className="text-center mt-4 border-top pt-3"
+            className="text-center pt-2"
             data-aos="fade-up"
             data-aos-delay="800"
           >
-            <p className="mb-0">
+            <p className="text-center border-top pt-2">
               &copy; 2024 IndorePlants. All rights reserved.
             </p>
           </div>

@@ -112,7 +112,8 @@ const Review = () => {
                   <div className="row g-4 justify-content-center">
                     {reviews.map((review) => (
                       <div
-                        className="col-md-4 col-sm-6"
+                        className="col-12 col-md-6 col-lg-4"
+                        // className="col-md-4 col-sm-6"
                         key={review.id}
                         data-aos="zoom-in-up"
                         data-aos-delay={review.id * 100}

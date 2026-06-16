@@ -41,3 +41,55 @@
 .about-section h2.display-4 {
   font-size: 45px;
 }
+
+@media (min-width: 1200px) {
+  .about-content {
+    min-height: auto;
+    padding: 20px 0;
+  }
+
+  .about-section .row {
+    margin-bottom: 0;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1200px) {
+  .about-content {
+    min-height: auto;
+    padding: 10px 0;
+  }
+
+  .about-content .row {
+    min-height: auto !important;
+  }
+
+  .left1,
+  .left2 {
+    padding-left: 5px !important;
+    padding-right: 5px !important;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .left1,
+  .left2 {
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+  }
+
+  .about-section .container {
+    max-width: 95%;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .about-content {
+    padding: 10px 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .about-content {
+    margin-bottom: 50px;
+  }
+}

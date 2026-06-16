@@ -153,18 +153,6 @@
   background-color: #e0a800;
 }
 
-@media (max-width: 768px) {
-  .review-title {
-    font-size: 32px;
-  }
-  .newsletter-box {
-    padding: 30px 20px;
-  }
-  .newsletter-box input.form-control {
-    width: 100% !important;
-  }
-}
-
 @keyframes slideInDown {
   from {
     opacity: 0;
@@ -187,5 +175,83 @@
 
   100% {
     transform: translateY(0px);
+  }
+}
+
+@media (min-width: 1400px) {
+  .review-section {
+    min-height: 90vh;
+  }
+}
+
+@media (min-width: 1200px) {
+  .review-section {
+    min-height: 95vh;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .review-title {
+    font-size: 36px;
+  }
+
+  .review-card {
+    padding: 20px;
+  }
+
+  .newsletter-box {
+    padding: 30px;
+  }
+
+  .newsletter-box input.form-control {
+    width: 70% !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .review-section {
+    min-height: auto;
+    padding: 60px 0;
+  }
+
+  .review-title {
+    font-size: 30px;
+  }
+
+  .review-card {
+    padding: 20px;
+  }
+
+  .review-text {
+    font-size: 13px;
+  }
+
+  .review-img {
+    width: 45px;
+    height: 45px;
+  }
+
+  .quote {
+    font-size: 24px;
+  }
+
+  .newsletter-section {
+    margin-top: 60px;
+  }
+
+  .newsletter-box {
+    padding: 25px 15px;
+  }
+
+  .newsletter-box h2 {
+    font-size: 24px;
+  }
+
+  .newsletter-box input.form-control {
+    width: 100% !important;
+  }
+
+  .newsletter-box button {
+    width: 100%;
   }
 }

@@ -14,6 +14,8 @@
   background: #f5f0d0;
   color: #333;
   animation: slideInDown 1s ease-in-out;
+  position: relative;
+  z-index: 999;
 }
 
 .footer h3 {
@@ -50,6 +52,25 @@ hr {
   color: #2e7d32;
 }
 
+.footer .border-top {
+  display: block !important;
+  width: 100%;
+  clear: both;
+  border: none;
+  border-top: 1px solid #2e7d32 !important;
+  margin-top: 20px !important;
+  padding-top: 15px !important;
+  text-align: center;
+}
+
+.footer .border-top p {
+  color: #333 !important;
+  font-size: 14px;
+  margin: 0 !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
 @keyframes slideInDown {
   from {
     opacity: 0;
@@ -58,5 +79,113 @@ hr {
   to {
     opacity: 1;
     transform: translateY(0);
+  }
+}
+
+@media (max-width: 991px) {
+  .footer .border-top {
+    display: block !important;
+    margin-top: 20px !important;
+    padding-top: 15px !important;
+  }
+
+  .footer .border-top p {
+    display: block !important;
+    margin-bottom: 0;
+  }
+
+  .footer {
+    overflow: visible !important;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .footer h3 {
+    font-size: 28px;
+  }
+
+  .footer h5 {
+    font-size: 16px;
+  }
+
+  .footer p,
+  .footer a,
+  .footer li {
+    font-size: 14px;
+  }
+
+  .footer .border-top {
+    margin-top: 15px !important;
+    padding-top: 10px !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .footer {
+    text-align: center;
+    padding: 40px 0;
+  }
+
+  .footer h3 {
+    font-size: 30px;
+    margin-bottom: 15px;
+  }
+
+  .footer h5 {
+    font-size: 18px;
+    margin-bottom: 12px;
+  }
+
+  .footer p,
+  .footer a,
+  .footer li {
+    font-size: 14px;
+  }
+
+  .footer .row > div {
+    margin-bottom: 25px;
+  }
+
+  .footer .d-flex.gap-3 {
+    gap: 15px !important;
+  }
+
+  .footer i {
+    font-size: 16px;
+  }
+
+  .footer .border-top {
+    margin-top: 10px !important;
+    padding-top: 10px !important;
+  }
+}
+
+@media (max-width: 575px) {
+  .footer {
+    padding: 30px 0;
+  }
+
+  .footer h3 {
+    font-size: 26px;
+  }
+
+  .footer h5 {
+    font-size: 16px;
+  }
+
+  .footer p,
+  .footer a,
+  .footer li {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .footer i {
+    font-size: 15px;
+  }
+
+  .footer .border-top {
+    margin-top: 5px !important;
+    padding-top: 8px !important;
   }
 }

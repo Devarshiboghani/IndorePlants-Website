@@ -27,7 +27,7 @@ const About = () => {
         <div className="container about-content">
           <div className="row align-items-center min-vh-50">
             <div
-              className="col-lg-6 d-flex justify-content-center mb-4 mb-lg-0 left1"
+              className="col-md-6 col-lg-6 d-flex justify-content-center mb-4 mb-lg-0 left1"
               data-aos="fade-left"
             >
               <div className="about-image-container">
@@ -40,7 +40,7 @@ const About = () => {
             </div>
 
             <div
-              className="col-lg-6 text-white px-4 left2"
+              className="col-md-6 col-lg-6 text-white px-4 left2"
               data-aos="fade-right"
             >
               <h2 className="display-4 fw-bold lh-sm mb-4">
@@ -61,7 +61,7 @@ const About = () => {
         <div className="container about-content">
           <div className="row align-items-center min-vh-50">
             <div
-              className="col-lg-6 text-white px-4 mb-4 mb-lg-0 left1"
+              className="col-md-6 col-lg-6 text-white px-4 mb-4 mb-lg-0 left1"
               data-aos="fade-left"
             >
               <h2 className="display-4 fw-bold lh-sm mb-4">
@@ -79,7 +79,7 @@ const About = () => {
             </div>
 
             <div
-              className="col-lg-6 d-flex justify-content-center left2"
+              className="col-md-6 col-lg-6 d-flex justify-content-center left2"
               data-aos="fade-right"
             >
               <div className="about-image-container">
